@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  margin: 20px;
+}
+
+.crud {
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+input,
+button {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#total {
+  display: inline-block;
+  background: #111;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+/* 🌙 زر الوضع الداكن */
+.dark-mode-toggle {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 1000;
+  transition: transform 0.4s ease, color 0.3s ease;
+}
+
+.dark-mode-toggle span:hover {
+  transform: rotate(25deg) scale(1.2);
+}
+
+/* ✨ حركة التحويل */
+.rotate {
+  animation: spin 0.6s ease;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  to {
+    transform: rotate(360deg) scale(1.2);
+  }
+}
+
+/* الوضع الداكن */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+  transition: 0.3s;
+}
+
+body.dark input,
+body.dark button {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+body.dark table {
+  background-color: #222;
+  color: #fff;
+}
+
+body.dark th,
+body.dark td {
+  border-color: #444;
+}
+/* 🌞 حركة الشمس المستمرة */
+.dark-mode-toggle span {
+  display: inline-block;
+}
+
+@keyframes rotateSun {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
